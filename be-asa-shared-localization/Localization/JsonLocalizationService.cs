@@ -73,6 +73,7 @@ namespace be_asa_shared_localization.Localization
         }
         private void LoadAllLanguages()
         {
+            var options = new JsonSerializerOptions { ReadCommentHandling = JsonCommentHandling.Skip };
             var path = Path.Combine(AppContext.BaseDirectory, "Resources", "i18n");
             if (!Directory.Exists(path)) return;
 
@@ -81,7 +82,7 @@ namespace be_asa_shared_localization.Localization
                 var culture = Path.GetFileNameWithoutExtension(file).ToLower();
                 var json = File.ReadAllText(file);
 
-                var element = JsonSerializer.Deserialize<JsonElement>(json);
+                var element = JsonSerializer.Deserialize<JsonElement>(json, options);
                 if (element.ValueKind == JsonValueKind.Object)
                 {
                     var flatDict = new Dictionary<string, string>();

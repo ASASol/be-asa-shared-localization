@@ -1,4 +1,14 @@
 {
+  // Module index 
+  // ModuleAuthen — lines 11–247
+  // Common — lines 249–282
+  // ModuleWebsite — lines 284–581
+  // ModulFoodOrder — lines 583–672
+  // ModuleIntegration — lines 674–687
+  // ModuleWholeSale — lines 689–950
+  // ModulePayment — lines 952–973
+
+  // ModuleAuthen
   "auth": {
     "INVALID_CREDENTIALS": "Invalid email or password.",
     "USER_NOT_ACTIVE": "The account has not been activated.",
@@ -37,19 +47,6 @@
     "PASSCODE_REQUIRED": "This action requires passcode verification.",
     "PASSCODE_EXPIRED": "Your passcode session has expired. Please enter your passcode again.",
     "COMMAND_IN_FUNCTION_NOT_FOUND": "The command is not configured for this function."
-  },
-  "common": {
-    "DATA_LOADED_SUCCESSFULLY": "Data loaded successfully.",
-    "DATA_LOADED_FAILED": "Data loading failed.",
-    "DATA_EXPORT_SUCCESSFULLY": "Data exported successfully.",
-    "DATA_EXPORT_FAILED": "Data export failed.",
-    "DATA_CREATED": "Data created successfully.",
-    "DATA_UPDATED": "Data updated successfully.",
-    "DATA_DELETED": "Data deleted successfully.",
-    "UNHANDLED_ERROR": "An unexpected error has occurred.",
-    "NAME_CAN_NOT_EMPTY": "Name can not empty.",
-    "LOG_NOT_FOUND": "Log not found",
-    "EXELY_API_KEY_ALREADY_LINKED": "ExelyApiKey '{0}' is already linked"
   },
   "branch": {
     "BRANCH_ALREADY_EXISTS": "Branch already exists.",
@@ -247,6 +244,44 @@
     "NOTIFICATION_DATA_NOT_FOUND": "Notification data not found.",
     "NOTIFICATION_DATA_ALREADY_EXISTS": "Notification data already exists."
   },
+  // End ModuleAuthen
+
+  // Common
+  "common": {
+    "DATA_LOADED_SUCCESSFULLY": "Data loaded successfully.",
+    "DATA_LOADED_FAILED": "Data loading failed.",
+    "DATA_EXPORT_SUCCESSFULLY": "Data exported successfully.",
+    "DATA_EXPORT_FAILED": "Data export failed.",
+    "DATA_CREATED": "Data created successfully.",
+    "DATA_UPDATED": "Data updated successfully.",
+    "DATA_DELETED": "Data deleted successfully.",
+    "UNHANDLED_ERROR": "An unexpected error has occurred.",
+    "NAME_CAN_NOT_EMPTY": "Name can not empty.",
+    "LOG_NOT_FOUND": "Log not found",
+    "EXELY_API_KEY_ALREADY_LINKED": "ExelyApiKey '{0}' is already linked"
+  },
+  "dashboard": {
+    "USER_NOT_FOUND_OR_INACTIVE": "User does not exist or is inactive.",
+    "WIDGET_NOT_FOUND": "Widget not found.",
+    "DASHBOARD_NOT_FOUND": "Dashboard not found.",
+    "USER_WIDGET_NOT_FOUND": "User widget not found.",
+    "WIDGET_POSITION_ALREADY_EXISTS": "A widget already exists at this position.",
+    "DUPLICATE_WIDGET_POSITION": "Duplicate widget position detected.",
+    "INVALID_WIDGETS_IN_DASHBOARD": "Some widgets do not belong to the user's dashboard.",
+    "REQUIRED_FIELD_MISSING": "Required field is missing.",
+    "INVALID_FIELD_FORMAT": "Invalid data format.",
+    "INVALID_DATE_FORMAT": "Invalid date format. Please use yyyy-MM-dd.",
+    "METRIC_EXECUTION_ERROR": "An error occurred while retrieving metric data.",
+    "DISPLAY_TYPE_NOT_FOUND": "Display type not found.",
+    "METRIC_NOT_FOUND": "Metric not found.",
+    "DISPLAY_TYPE_NOT_SUPPORTED_BY_WIDGET": "Display type is not supported by the widget.",
+    "USER_WIDGET_ACCESS_DENIED": "You do not have permission to access this widget.",
+    "WIDGET_CODE_ALREADY_EXISTS": "Widget code already exists",
+    "ONLY_OWN_DASHBOARD_ACCESS": "You are only allowed to perform actions on your own dashboard."
+  },
+  // End Common
+
+  // ModuleWebsite
   "product": {
     "NOT_FOUND": "Product does not exist.",
     "MAIN_NOT_FOUND": "Main product does not exist.",
@@ -543,6 +578,9 @@
   "banner": {
     "NOT_FOUND": "Banner not found."
   },
+  // End ModuleWebsite
+
+  // ModulFoodOrder
   "table": {
     "TABLE_NOT_FOUND": "Table/Room not found.",
     "TABLE_NOT_FOUND_WITH_CODE": "Could not find table/room with code: {0}.",
@@ -618,25 +656,6 @@
     "CANNOT_CHANGE_TABLE_DIFFERENT_OUTLET": "Cannot change table between different outlets.",
     "ORDER_NOT_BELONG_TO_CUSTOMER": "This sales order does not belong to you."
   },
-  "dashboard": {
-    "USER_NOT_FOUND_OR_INACTIVE": "User does not exist or is inactive.",
-    "WIDGET_NOT_FOUND": "Widget not found.",
-    "DASHBOARD_NOT_FOUND": "Dashboard not found.",
-    "USER_WIDGET_NOT_FOUND": "User widget not found.",
-    "WIDGET_POSITION_ALREADY_EXISTS": "A widget already exists at this position.",
-    "DUPLICATE_WIDGET_POSITION": "Duplicate widget position detected.",
-    "INVALID_WIDGETS_IN_DASHBOARD": "Some widgets do not belong to the user's dashboard.",
-    "REQUIRED_FIELD_MISSING": "Required field is missing.",
-    "INVALID_FIELD_FORMAT": "Invalid data format.",
-    "INVALID_DATE_FORMAT": "Invalid date format. Please use yyyy-MM-dd.",
-    "METRIC_EXECUTION_ERROR": "An error occurred while retrieving metric data.",
-    "DISPLAY_TYPE_NOT_FOUND": "Display type not found.",
-    "METRIC_NOT_FOUND": "Metric not found.",
-    "DISPLAY_TYPE_NOT_SUPPORTED_BY_WIDGET": "Display type is not supported by the widget.",
-    "USER_WIDGET_ACCESS_DENIED": "You do not have permission to access this widget.",
-    "WIDGET_CODE_ALREADY_EXISTS": "Widget code already exists",
-    "ONLY_OWN_DASHBOARD_ACCESS": "You are only allowed to perform actions on your own dashboard."
-  },
   "qrcode": {
     "DEPARTMENT_CODE_REQUIRED": "Department code is required.",
     "OUTLET_CODE_REQUIRED": "Outlet code is required.",
@@ -650,6 +669,9 @@
     "QRCODE_GENERATED_SUCCESSFULLY": "QR code generated successfully.",
     "SYS_URL_GEN_QRCODE_NOT_CONFIGURED": "The system parameter SYS_URL_GEN_QRCODE is not configured."
   },
+  // End ModulFoodOrder
+
+  // ModuleIntegration
   "connection": {
     "EXELY_CONNECTION_CONFIGURATION_NOT_FOUND": "Exely connection configuration was not found."
   },
@@ -662,6 +684,272 @@
   "extraService": {
     "NOT_FOUND": "Extra service not found."
   },
+  // End ModuleIntegration
+
+  // ModuleWholeSale
+  "businessPartner": {
+    "S1_REQUIRED": "S1 is required.",
+    "S1_TOO_LONG": "S1 must be at most 12 characters.",
+    "CUSTOMER_NOT_FOUND": "Customer not found.",
+    "PARTNER_NOT_FOUND": "Business partner not found.",
+    "INVALID_PARTNER_ID": "The business partner ID is required and must be at most 20 characters.",
+    "PARTNER_TYPE_UNAVAILABLE": "The business partner type does not exist or is inactive.",
+    "COUNTRY_UNAVAILABLE": "The country does not exist or is inactive.",
+    "INVALID_PROVINCE_FOR_COUNTRY": "The province or city is invalid for the selected country.",
+    "PARTNER_TYPE_REQUIRED": "Select a business partner type.",
+    "COUNTRY_REQUIRED": "Select a country.",
+    "PROVINCE_REQUIRED": "Select a province or city."
+  },
+  "inventory": {
+    "ITEM_ID_ALREADY_EXISTS": "The inventory item ID already exists.",
+    "ITEM_ID_REQUIRED": "The inventory item ID is required.",
+    "ITEM_NAME_REQUIRED": "The inventory item name is required.",
+    "ITEM_DETAILS_REQUIRED": "Inventory item details are required.",
+    "ITEM_ID_NOT_FOUND": "Inventory item '{0}' was not found.",
+    "INVALID_ITEM_ID": "The item ID is required and must be at most 20 characters.",
+    "ITEM_NOT_FOUND": "Item not found.",
+    "UNIT_NOT_FOUND": "Unit of measure '{0}' does not exist.",
+    "ITEM_TYPE_NOT_FOUND": "Item type '{0}' does not exist."
+  },
+  "paymentAndDeposit": {
+    "DUPLICATE_SURPLUS_VOUCHER_NUMBER": "The numbering configuration generated a duplicate surplus voucher number.",
+    "INVALID_DEPOSIT_INPUT": "Supply deposit lines only for DC vouchers. Omit DepositAmount when supplying deposit lines.",
+    "CONFLICTING_FEE_INPUT": "Use only one method to specify fees.",
+    "INVALID_FEE_VOUCHER": "Only a payment receipt can include a fee voucher, and the fee amount must be greater than zero.",
+    "SETTLEMENT_ON_CREATION_UNSUPPORTED": "Only receipt and deposit vouchers (group 11) can be settled on creation.",
+    "PAYMENT_LINES_REQUIRE_RECEIPT": "Payment lines are only valid for payment receipts.",
+    "FEE_NOTE_TOO_LONG": "Fee notes must be at most 400 characters.",
+    "VOUCHER_NUMBER_GENERATION_FAILED": "Could not generate a voucher number for type {0}.",
+    "PARTNER_NOT_FOUND": "Customer or supplier not found.",
+    "VOUCHER_ID_NOT_FOUND": "Voucher {0} was not found.",
+    "CHECK_DEFAULT_VOUCHER_TYPE": "Check the SAL_VoucherTypeDefault setting in SYS_Param.",
+    "INVALID_RECEIPT_DETAILS": "Check the customer ID, voucher date and notes.",
+    "VOUCHER_TYPE_MISSING_OR_DELETED": "Voucher type {0} does not exist or has been deleted.",
+    "INVALID_VOUCHER_TYPE": "Invalid voucher type.",
+    "UNSUPPORTED_VOUCHER_GROUP": "Voucher group {0} is unsupported.",
+    "DEPOSIT_UNAVAILABLE": "Deposit voucher {0} is no longer valid or does not belong to the selected customer.",
+    "PURCHASE_VOUCHER_UNAVAILABLE": "Purchase voucher {0} is no longer valid or does not belong to the selected business partner.",
+    "PAYMENT_VOUCHER_UNAVAILABLE": "Payment voucher {0} can no longer be used for the selected customer.",
+    "TOO_MANY_FEE_LINES": "The number of fee lines exceeds the limit for one receipt.",
+    "INVALID_AMOUNT_PRECISION_OR_RANGE": "The amount exceeds the limit or has more than 4 decimal places.",
+    "FEE_NAME_TOO_LONG": "The fee name must be at most 400 characters.",
+    "SALES_VOUCHER_NOTE_TOO_LONG": "Notes for each selected sales voucher must be at most 400 characters.",
+    "DEPOSIT_VOUCHER_NOTE_TOO_LONG": "Notes for each selected deposit voucher must be at most 400 characters.",
+    "INVALID_SALES_VOUCHER_SELECTION": "Select valid sales vouchers without duplicates for settlement.",
+    "SALES_VOUCHER_REQUIRED": "Select at least one sales voucher for settlement.",
+    "SALES_VOUCHER_TYPE_NOT_CONFIGURED": "No sales voucher type (group 22) is configured in IT1007.",
+    "INVALID_DEPOSIT_VOUCHER_LIST": "The deposit voucher list is invalid or contains duplicates.",
+    "INVALID_PAYMENT_VOUCHER_LIST": "The payment voucher list is invalid or contains duplicates.",
+    "INVALID_DEPOSIT_LINE": "Each deposit must have a positive amount and notes of at most 400 characters.",
+    "DEPOSIT_AMOUNT_OR_VOUCHERS_REQUIRED": "Enter a deposit amount or select deposit or payment vouchers for settlement.",
+    "INELIGIBLE_SALES_VOUCHER": "Voucher {0} must be an unpaid VND sales voucher for this customer with stock already deducted.",
+    "INVALID_STANDALONE_DEPOSIT": "A deposit voucher requires a positive amount and no source vouchers.",
+    "SOURCE_REQUIRES_SALES_SETTLEMENT": "Select source vouchers for a deposit only when settling sales vouchers.",
+    "DEPOSIT_SETTLEMENT_SHORTFALL": "The deposit and selected vouchers fall short of the sales voucher total by {0:G29} VND.",
+    "USE_SETTLEMENT_FOR_SALES_VOUCHERS": "Use the settlement function when selecting sales vouchers for a deposit.",
+    "DUPLICATE_FEE_VOUCHER_NUMBER": "The numbering configuration generated a duplicate voucher number for a fee.",
+    "EDIT_REQUIRES_PENDING_RECEIPT": "Only pending payment receipts can be edited.",
+    "EDIT_REQUIRES_UNUSED_PENDING_RECEIPT": "Only pending payment receipts that have never been used as a source can be edited.",
+    "DEPOSIT_REQUIRES_BALANCE_DUE": "Apply a deposit only when there is an amount due.",
+    "SELECT_SALES_VOUCHER_FIRST": "Select a sales voucher before applying deposit vouchers or adding fees.",
+    "RECEIPT_TYPE_NOT_CONFIGURED": "No payment receipt type is configured in IT1007.",
+    "INVALID_PAYMENT_LINE_REFERENCE": "The payment line is duplicated or does not belong to the voucher being edited.",
+    "SELF_REFERENCE_NOT_ALLOWED": "A voucher cannot be its own source.",
+    "RECEIPT_TYPE_UNDETERMINED": "Could not determine the payment receipt type.",
+    "INVALID_RECEIPT_TYPE": "Invalid payment receipt type.",
+    "INVALID_RECEIPT_ID_OR_TYPE": "Invalid payment receipt ID or type.",
+    "INVALID_RECEIPT_ID": "Invalid payment receipt ID.",
+    "INVALID_PAYMENT_LINE": "Each payment line requires a valid date and a positive amount.",
+    "POSITIVE_PAYMENT_REQUIRED": "Enter a payment line or select a payment voucher with a positive amount.",
+    "PAYMENT_REQUIRED": "Enter a payment line or select a payment voucher.",
+    "SETTLE_FEE_WITH_RECEIPT": "The fee voucher is settled together with the payment receipt.",
+    "INVALID_RECEIPT_DATA": "The payment receipt contains invalid data.",
+    "RECEIPT_ALREADY_USED": "The payment receipt has already been used in another payment voucher.",
+    "RECEIPT_ALREADY_SETTLED": "The payment receipt has already been settled. Reload its details.",
+    "RECEIPT_NOT_PENDING": "The payment receipt is not pending settlement.",
+    "SOURCE_AMOUNT_CHANGED": "The source voucher amount has changed. Review the payment receipt.",
+    "PAYMENT_SHORTFALL": "The payment and deposit fall short by {0:G29} VND.",
+    "INVALID_PAYMENT_NAME_OR_NOTE": "The payment name must be at most 255 characters and the notes at most 400 characters.",
+    "RECEIPT_FEE_DESCRIPTION": "Fee collected with the payment receipt.",
+    "CONFLICTING_WITHDRAWAL_INPUT": "Supply either withdrawal lines or WithdrawalAmount.",
+    "PURCHASE_VOUCHER_NOTE_TOO_LONG": "Notes for each selected purchase voucher must be at most 400 characters.",
+    "INVALID_PURCHASE_VOUCHER_LIST": "The purchase voucher list is invalid or contains duplicates.",
+    "INVALID_WITHDRAWAL_LINE": "Each withdrawal line requires a valid date and a positive amount.",
+    "POSITIVE_WITHDRAWAL_REQUIRED": "Enter a withdrawal amount greater than zero.",
+    "INVALID_WITHDRAWAL_SOURCE_TYPE": "Only deposit and payment vouchers can be selected for a withdrawal. Sales vouchers are ineligible.",
+    "INVALID_WITHDRAWAL_NAME_OR_NOTE": "The withdrawal voucher name must be at most 255 characters and the notes at most 400 characters.",
+    "WITHDRAWAL_TOTAL_MISMATCH": "The withdrawal total ({0:G29} VND) must equal the total of the selected vouchers ({1:G29} VND).",
+    "MATCHING_WITHDRAWAL_SOURCES_REQUIRED": "Select at least one source voucher. The selected total must equal the withdrawal total.",
+    "WITHDRAWAL_LINE_REQUIRED": "Enter at least one valid withdrawal line.",
+    "DELETE_REQUIRES_INCOMPLETE_VOUCHER": "Only incomplete vouchers can be deleted.",
+    "VOUCHER_TYPE_NOT_CONFIGURED": "No voucher type is configured in IT1007.",
+    "DEPOSIT_REFERENCED": "The deposit voucher cannot be deleted because another voucher references it.",
+    "FEE_VOUCHER_COMPLETED": "The payment receipt cannot be deleted because its fee voucher is complete.",
+    "VOUCHER_REFERENCED": "The voucher cannot be deleted because another voucher references it.",
+    "VOUCHER_NOT_FOUND": "Voucher not found.",
+    "VOUCHER_TYPE_UNDETERMINED": "Could not determine the voucher type.",
+    "VOUCHER_TYPE_MISSING_OR_UNSUPPORTED": "Voucher type {0} does not exist or is unsupported.",
+    "INVALID_VOUCHER_ID_OR_TYPE": "Invalid voucher ID or type.",
+    "AMBIGUOUS_VOUCHER_ID": "Multiple voucher types use this ID. Select a voucher type.",
+    "DELETE_FEE_WITH_RECEIPT": "The fee voucher is deleted together with the payment receipt.",
+    "DEPOSIT_LINES_CHANGED": "The deposit lines have changed. Reopen the deposit voucher to review them.",
+    "INVALID_DEPOSIT_AMOUNT_OR_NOTE": "Each deposit requires a valid amount and notes of at most 400 characters.",
+    "UPDATE_DEPOSITS_WITH_VOUCHER": "Update the deposits together with the deposit voucher.",
+    "EDIT_AMOUNT_REQUIRES_VND": "Only VND deposit voucher amounts can be edited.",
+    "EDIT_REQUIRES_ACTIVE_DEPOSIT": "Only active deposit vouchers can be updated.",
+    "ORIGINAL_DEPOSIT_EDIT_LIMIT": "Only the date or amount of the original deposit voucher can be edited.",
+    "RECEIPT_OR_DEPOSIT_NOT_FOUND": "Payment receipt or deposit voucher not found.",
+    "UPDATE_UNSUPPORTED": "This voucher type does not support updates.",
+    "INVALID_DATE_OR_NOTE": "Invalid voucher date or notes.",
+    "FEE_VOUCHER_READ_ONLY": "An existing fee voucher can only be viewed.",
+    "INVALID_DC_DEPOSIT_AMOUNT": "The deposit amount applies only to DC vouchers and must be positive with at most 4 decimal places.",
+    "INVALID_PAYMENT_DATE": "The payment line date is invalid.",
+    "INVALID_LINKED_AMOUNT": "The amount linked to the voucher is invalid.",
+    "SUITABLE_VOUCHER_TYPE_NOT_CONFIGURED": "No matching voucher type is configured in IT1007.",
+    "VOUCHER_TYPE_INVALID_OR_DELETED": "Voucher type {0} is invalid or has been deleted.",
+    "FEE_VOUCHER_LABEL": "Fee voucher",
+    "INVALID_DATE_RANGE": "The start date must be on or before the end date.",
+    "VALID_CUSTOMER_REQUIRED": "Select a valid customer."
+  },
+  "salesTicket": {
+    "SALES_TYPE_NOT_CONFIGURED": "No sales document type (group 22) is configured in IT1007.",
+    "DEDICATED_TRIP_TYPE_NOT_CONFIGURED": "No separate trip document type (group 21) is configured in IT1007.",
+    "NOTE_TOO_LONG": "Sales voucher notes must be at most 400 characters.",
+    "NUMBER_GENERATION_FAILED": "Could not generate a sales voucher number.",
+    "TRIP_LINE_NOT_FOUND": "The item line for the selected trip was not found.",
+    "CUSTOMER_NOT_FOUND": "Customer not found.",
+    "DELETE_REQUIRES_PROCESSING": "Only sales vouchers being processed can be deleted.",
+    "TRIP_DOCUMENT_TYPE_REQUIRED": "No dedicated TRIP document type is configured for trips.",
+    "LINKED_RECEIPT_OR_DEPOSIT": "The sales voucher cannot be deleted because it is linked to a receipt or deposit voucher.",
+    "NOT_FOUND": "Sales voucher not found.",
+    "ORIGINAL_TRIP_LINE_NOT_FOUND": "Could not identify the original trip line for item {0}.",
+    "INVALID_ID": "Invalid sales voucher ID.",
+    "INVALID_RETURN_QUANTITY": "The quantity on the line to be returned to stock is invalid.",
+    "AMOUNT_OR_TAX_OUT_OF_RANGE": "The line amount or tax exceeds the allowed limit.",
+    "INSUFFICIENT_REMAINING_QUANTITY": "Insufficient stock for item {0}. Only {1:0.########} remains.",
+    "RETURN_TO_TRIP_FAILED": "Could not return item {0} to trip {1}.",
+    "INSUFFICIENT_SOLD_QUANTITY": "The quantity sold for item {0} is insufficient for the stock return.",
+    "QUANTITY_EDIT_REQUIRES_PROCESSING": "Quantities can only be edited on sales vouchers being processed.",
+    "LINE_CHANGES_REQUIRE_PROCESSING": "Items can only be added or removed on sales vouchers being processed.",
+    "LINES_CHANGED": "The item list has changed. Reopen the voucher and try again.",
+    "LINE_DOES_NOT_BELONG_TO_VOUCHER": "The item line does not belong to the sales voucher being updated.",
+    "SETTLED_VOUCHER_READ_ONLY": "A settled sales voucher cannot be edited.",
+    "STOCK_DEDUCTED_TRIP_CHANGE_FORBIDDEN": "The trip cannot be changed after stock has been deducted for the line.",
+    "INVALID_NEW_CUSTOMER": "The new customer ID does not exist or is not marked as a customer.",
+    "INVALID_CURRENT_QUANTITY": "The current item line quantity is invalid.",
+    "INVALID_REQUESTED_STATUS": "Invalid sales voucher status '{0}'.",
+    "PAID_STATUS_NOT_CONFIGURED": "The paid status for sales vouchers has not been configured.",
+    "INVALID_UNIT_PRICE": "The unit price must be within the allowed range, be zero or greater and have at most 4 decimal places.",
+    "LINE_NOTE_TOO_LONG": "Item line notes must be at most 400 characters.",
+    "INVALID_QUANTITY": "Quantity must be positive with at most 20 integer digits and 8 decimal places.",
+    "AMOUNT_OUT_OF_RANGE": "The line amount exceeds the allowed limit.",
+    "VALID_TRIP_LINE_REQUIRED": "Select a valid item line from the trip.",
+    "VALID_SALE_DATE_REQUIRED": "Select a valid sale date.",
+    "ITEM_REQUIRED": "Add at least one item.",
+    "INVALID_ITEM_LINE": "Invalid item line.",
+    "INVALID_LINE_TRANSACTION_ID": "The item line transaction ID is invalid or duplicated.",
+    "VALID_VOUCHER_REQUIRED": "Select a valid sales voucher."
+  },
+  "saleTrip": {
+    "LICENSE_PLATE_TOO_LONG": "The license plate must be at most 20 characters.",
+    "INVALID_WASTE_INPUT": "Enter waste either as a total or per line. Total waste must be zero or greater with at most 8 decimal places.",
+    "VALID_TRIP_TYPE_NOT_CONFIGURED": "No valid trip document type (group 21) is configured in IT1007.",
+    "PURCHASE_TYPE_NOT_CONFIGURED": "No valid MH document type is configured.",
+    "INVALID_COST_LINE": "Invalid cost line.",
+    "TRIP_NOTE_TOO_LONG": "Trip notes must be at most 400 characters.",
+    "ITEM_NOTE_TOO_LONG": "Item notes must be at most 400 characters.",
+    "INVALID_PURCHASE_PRICE": "The purchase price must be zero or greater with at most 4 decimal places.",
+    "TRIP_NUMBER_GENERATION_FAILED": "Could not generate a valid trip document number.",
+    "ITEMS_NOT_FOUND": "Items not found: {0}.",
+    "SUPPLIER_NOT_FOUND": "Supplier not found.",
+    "WASTE_REASON_TOO_LONG": "The reason for waste must be at most 255 characters.",
+    "TRIP_ID_ALREADY_EXISTS": "The trip ID already exists.",
+    "TRIP_ID_TOO_LONG": "The trip ID must be at most 20 characters.",
+    "USER_ID_TOO_LONG": "The user ID must be at most 20 characters.",
+    "INVALID_WASTE_QUANTITY": "The waste quantity must be zero or greater with at most 8 decimal places.",
+    "INVALID_FINISHED_QUANTITY": "The finished goods quantity must be positive with at most 8 decimal places.",
+    "CATALOG_ITEM_REQUIRED": "Select an item from the catalog.",
+    "ENTRY_DATE_REQUIRED": "Select an entry date.",
+    "SUPPLIER_REQUIRED": "Select a supplier.",
+    "TRIP_NOT_FOUND": "Trip not found.",
+    "TRIP_REQUIRED": "Select a trip.",
+    "TRIP_TYPE_NOT_CONFIGURED": "No trip document type (group 21) is configured in IT1007.",
+    "TRIP_LINKED_TO_WITHDRAWAL": "The trip cannot be deleted because it is linked to a withdrawal voucher.",
+    "TRIP_HAS_SOLD_ITEMS": "The trip cannot be deleted because items have already been sold.",
+    "TRIP_HAS_SALES_VOUCHER_ITEMS": "The trip cannot be deleted because its items have been used on a sales voucher.",
+    "TRIP_INVENTORY_NOT_FOUND": "No item data was found for the trip.",
+    "REOPEN_REQUIRES_STOPPED_TRIP": "Only stopped trips can be reopened.",
+    "DUPLICATE_ITEM_TRANSACTION_IDS": "The item list contains duplicate transaction IDs.",
+    "SOLD_ITEM_ID_CHANGE_FORBIDDEN": "The item ID cannot be changed on a line with sales.",
+    "WASTE_CHANGE_FORBIDDEN": "Waste cannot be changed while retaining the saved figures.",
+    "SOLD_ITEM_DELETE_FORBIDDEN": "An item line with sales cannot be deleted.",
+    "ITEM_USED_IN_SALES_VOUCHER": "An item line used in a sales voucher cannot be deleted.",
+    "INVALID_UNALLOCATED_WASTE": "Unallocated waste must be zero or greater with at most 8 decimal places.",
+    "FINISHED_QUANTITY_BELOW_SOLD": "The finished goods quantity for item {0} must be at least {1:0.########}, the quantity already sold.",
+    "INVALID_STATUS": "Invalid trip status.",
+    "COST_NO_LONGER_ON_TRIP": "The cost being edited is no longer on the trip.",
+    "COST_CONTENT_CONFLICT": "This cost already exists with different details.",
+    "INVALID_COST_LINE_ID": "The cost line ID is invalid or duplicated.",
+    "INVALID_REQUESTED_STATUS": "Invalid trip status '{0}'.",
+    "INVALID_STORED_SOLD_QUANTITY": "The quantity sold recorded on the trip is invalid.",
+    "INVALID_STATUS_CONFIGURATION": "The TripVoucherStatus configuration for {0} is invalid or duplicated.",
+    "STATUS_NOT_CONFIGURED": "Status {0} has not been configured for trips.",
+    "INVALID_COST_UNIT_PRICE": "The unit price must be zero or greater with at most 15 integer digits and 4 decimal places.",
+    "COST_NOTE_TOO_LONG": "Cost notes must be at most 1000 characters.",
+    "INVALID_COST_QUANTITY": "Quantity must be positive with at most 15 integer digits and 3 decimal places.",
+    "INVALID_COST_NAME": "The cost name must be between 1 and 200 characters."
+  },
+  "voucherType": {
+    "ID_ALREADY_EXISTS": "The voucher type ID already exists.",
+    "DETAILS_REQUIRED": "Voucher type details are required.",
+    "ID_NOT_FOUND": "Voucher type '{0}' was not found.",
+    "ID_MISMATCH": "The voucher type IDs in the URL and request must match. The primary key cannot be changed.",
+    "INVALID_PAGINATION": "Invalid pagination parameters.",
+    "FIELD_TOO_LONG": "{0} must be at most 20 characters.",
+    "INVALID_FLAGS": "IsDefault and Separated must each be either 0 or 1.",
+    "INVALID_SEPARATOR": "The separator must be at most one character and is required when Separated = 1.",
+    "INVALID_ID": "The voucher type ID is required and must be at most 20 characters.",
+    "GROUP_LABEL": "Voucher group",
+    "NEGATIVE_OUTPUT_SETTINGS": "OutputOrder and OutputLength cannot be negative.",
+    "INVALID_NAME": "The voucher type name is required and must be at most 400 characters."
+  },
+  "fileStorage": {
+    "STORAGE_DIRECTORY_MISSING": "The storage directory does not exist and automatic creation is disabled in production. Path: {0}",
+    "EMPTY_FILE": "The file is empty."
+  },
+  "repository": {
+    "ENTITY_HAS_NO_PRIMARY_KEY": "Entity '{0}' has no primary key. Supply orderBy for pagination.",
+    "KEY_VALUES_REQUIRED": "Key values cannot be null or empty.",
+    "TRANSACTION_ALREADY_ACTIVE": "A transaction is already active.",
+    "NO_TRANSACTION_TO_COMMIT": "No active transaction to commit.",
+    "QUERY_REQUIRES_TRANSACTION": "Start a transaction before running the query."
+  },
+  "userContext": {
+    "CUSTOMER_CODE_CLAIM_MISSING": "The token is missing the CustomerCode claim.",
+    "USER_ID_CLAIM_MISSING": "The token is missing the UserId claim.",
+    "USERNAME_CLAIM_MISSING": "The token is missing the Username claim."
+  },
+  "report": {
+    "INVALID_FIELD_FORMAT": "Invalid data format for '{0}'.",
+    "CONFIGURATION_NOT_FOUND": "Report configuration not found: {0}",
+    "TEMPLATE_CODE_NOT_FOUND": "Report template not found: {0}",
+    "EXECUTION_FAILED": "Failed to retrieve report data. Error details: {0}",
+    "FIELD_REQUIRED": "Select a value for the required field '{0}'.",
+    "INVALID_DATABASE_CONFIGURATION": "Check the database configuration. Required data is missing or invalid."
+  },
+  "reportTemplate": {
+    "TEMPLATE_GROUP_NOT_FOUND": "Report template group not found.",
+    "TEMPLATE_NOT_FOUND": "Report template not found.",
+    "TEMPLATE_CODE_ALREADY_EXISTS": "Report template code '{0}' already exists.",
+    "TEMPLATE_FILE_NOT_FOUND": "Report template file not found: {0}",
+    "INVALID_TEMPLATE_NAME": "Invalid report template name."
+  },
+  "voucherNumber": {
+    "SEQUENCE_EXHAUSTED": "There are no more sequence numbers for this prefix."
+  },
+  // End ModuleWholeSale
+
+  // ModulePayment
   "shift": {
     "INVALID_FILTERS_OR_PAGINATION": "Invalid filters or pagination. PageNumber must be positive, PageSize must be 1-100, Status must be 1 or 2.",
     "OPEN_SESSION_ALREADY_EXISTS": "The user already has an open session for this department, outlet and business date. Close it before opening another shift.",
@@ -682,4 +970,5 @@
     "NOT_FOUND": "Shift was not found.",
     "INVALID_SCOPE": "A valid outlet, department, business date and numeric shift code are required."
   }
+  // End ModulePayment
 }

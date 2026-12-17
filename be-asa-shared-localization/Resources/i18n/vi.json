@@ -1,4 +1,14 @@
 {
+  // Mục lục module 
+  // ModuleAuthen — dòng 11–247
+  // Common — dòng 249–282
+  // ModuleWebsite — dòng 284–581
+  // ModulFoodOrder — dòng 583–672
+  // ModuleIntegration — dòng 674–687
+  // ModuleWholeSale — dòng 689–950
+  // ModulePayment — dòng 952–973
+
+  // ModuleAuthen
   "auth": {
     "INVALID_CREDENTIALS": "Email hoặc mật khẩu không hợp lệ.",
     "USER_NOT_ACTIVE": "Tài khoản chưa được kích hoạt.",
@@ -37,19 +47,6 @@
     "PASSCODE_REQUIRED": "Chức năng này yêu cầu xác thực Passcode.",
     "PASSCODE_EXPIRED": "Phiên xác thực Passcode đã hết hạn. Vui lòng nhập lại Passcode.",
     "COMMAND_IN_FUNCTION_NOT_FOUND": "Không tồn tại hành động trên chức năng."
-  },
-  "common": {
-    "DATA_LOADED_SUCCESSFULLY": "Tải dữ liệu thành công.",
-    "DATA_LOADED_FAILED": "Tải dữ liệu thất bại.",
-    "DATA_EXPORT_SUCCESSFULLY": "Xuất dữ liệu thành công.",
-    "DATA_EXPORT_FAILED": "Xuất dữ liệu thất bại.",
-    "DATA_CREATED": "Tạo dữ liệu thành công.",
-    "DATA_UPDATED": "Cập nhật dữ liệu thành công.",
-    "DATA_DELETED": "Xóa dữ liệu thành công.",
-    "UNHANDLED_ERROR": "Đã xảy ra lỗi không xác định.",
-    "NAME_CAN_NOT_EMPTY": "Tên không được trống",
-    "LOG_NOT_FOUND": "Không tìm thấy log",
-    "EXELY_API_KEY_ALREADY_LINKED": "ExelyApiKey '{0}' đã được liên kết."
   },
   "branch": {
     "BRANCH_ALREADY_EXISTS": "Chi nhánh đã tồn tại.",
@@ -247,6 +244,44 @@
     "NOTIFICATION_DATA_NOT_FOUND": "Không tìm thấy dữ liệu thông báo.",
     "NOTIFICATION_DATA_ALREADY_EXISTS": "Dữ liệu thông báo đã tồn tại."
   },
+  // End ModuleAuthen
+
+  // Common
+  "common": {
+    "DATA_LOADED_SUCCESSFULLY": "Tải dữ liệu thành công.",
+    "DATA_LOADED_FAILED": "Tải dữ liệu thất bại.",
+    "DATA_EXPORT_SUCCESSFULLY": "Xuất dữ liệu thành công.",
+    "DATA_EXPORT_FAILED": "Xuất dữ liệu thất bại.",
+    "DATA_CREATED": "Tạo dữ liệu thành công.",
+    "DATA_UPDATED": "Cập nhật dữ liệu thành công.",
+    "DATA_DELETED": "Xóa dữ liệu thành công.",
+    "UNHANDLED_ERROR": "Đã xảy ra lỗi không xác định.",
+    "NAME_CAN_NOT_EMPTY": "Tên không được trống",
+    "LOG_NOT_FOUND": "Không tìm thấy log",
+    "EXELY_API_KEY_ALREADY_LINKED": "ExelyApiKey '{0}' đã được liên kết."
+  },
+  "dashboard": {
+    "USER_NOT_FOUND_OR_INACTIVE": "Người dùng không tồn tại hoặc đã bị vô hiệu hóa.",
+    "WIDGET_NOT_FOUND": "Không tìm thấy widget.",
+    "DASHBOARD_NOT_FOUND": "Không tìm thấy dashboard.",
+    "USER_WIDGET_NOT_FOUND": "Không tìm thấy widget của người dùng.",
+    "WIDGET_POSITION_ALREADY_EXISTS": "Đã tồn tại widget tại vị trí này.",
+    "DUPLICATE_WIDGET_POSITION": "Phát hiện vị trí widget bị trùng.",
+    "INVALID_WIDGETS_IN_DASHBOARD": "Một số widget không thuộc dashboard của người dùng.",
+    "REQUIRED_FIELD_MISSING": "Trường dữ liệu bắt buộc chưa được nhập.",
+    "INVALID_FIELD_FORMAT": "Định dạng dữ liệu không hợp lệ.",
+    "INVALID_DATE_FORMAT": "Định dạng ngày không hợp lệ. Vui lòng sử dụng yyyy-MM-dd.",
+    "METRIC_EXECUTION_ERROR": "Có lỗi xảy ra khi lấy dữ liệu metric.",
+    "DISPLAY_TYPE_NOT_FOUND": "Không tìm thấy loại hiển thị.",
+    "METRIC_NOT_FOUND": "Không tìm thấy metric.",
+    "DISPLAY_TYPE_NOT_SUPPORTED_BY_WIDGET": "Loại hiển thị không được hỗ trợ bởi widget.",
+    "USER_WIDGET_ACCESS_DENIED": "Bạn không có quyền truy cập widget này.",
+    "WIDGET_CODE_ALREADY_EXISTS": "Mã widget đã tồn tại",
+    "ONLY_OWN_DASHBOARD_ACCESS": "Bạn chỉ có quyền thao tác trên dashboard của chính mình."
+  },
+  // End Common
+
+  // ModuleWebsite
   "product": {
     "NOT_FOUND": "Không tìm thấy sản phẩm.",
     "MAIN_NOT_FOUND": "Không tìm thấy sản phẩm chính.",
@@ -543,6 +578,9 @@
   "banner": {
     "NOT_FOUND": "Không tìm thấy banner."
   },
+  // End ModuleWebsite
+
+  // ModulFoodOrder
   "table": {
     "TABLE_NOT_FOUND": "Không tìm thấy bàn/phòng.",
     "TABLE_NOT_FOUND_WITH_CODE": "Không tìm thấy bàn/phòng với mã: {0}.",
@@ -618,25 +656,6 @@
     "CANNOT_CHANGE_TABLE_DIFFERENT_OUTLET": "Không thể chuyển bàn giữa các outlet khác nhau.",
     "ORDER_NOT_BELONG_TO_CUSTOMER": "Đơn bán hàng này không thuộc về bạn."
   },
-  "dashboard": {
-    "USER_NOT_FOUND_OR_INACTIVE": "Người dùng không tồn tại hoặc đã bị vô hiệu hóa.",
-    "WIDGET_NOT_FOUND": "Không tìm thấy widget.",
-    "DASHBOARD_NOT_FOUND": "Không tìm thấy dashboard.",
-    "USER_WIDGET_NOT_FOUND": "Không tìm thấy widget của người dùng.",
-    "WIDGET_POSITION_ALREADY_EXISTS": "Đã tồn tại widget tại vị trí này.",
-    "DUPLICATE_WIDGET_POSITION": "Phát hiện vị trí widget bị trùng.",
-    "INVALID_WIDGETS_IN_DASHBOARD": "Một số widget không thuộc dashboard của người dùng.",
-    "REQUIRED_FIELD_MISSING": "Trường dữ liệu bắt buộc chưa được nhập.",
-    "INVALID_FIELD_FORMAT": "Định dạng dữ liệu không hợp lệ.",
-    "INVALID_DATE_FORMAT": "Định dạng ngày không hợp lệ. Vui lòng sử dụng yyyy-MM-dd.",
-    "METRIC_EXECUTION_ERROR": "Có lỗi xảy ra khi lấy dữ liệu metric.",
-    "DISPLAY_TYPE_NOT_FOUND": "Không tìm thấy loại hiển thị.",
-    "METRIC_NOT_FOUND": "Không tìm thấy metric.",
-    "DISPLAY_TYPE_NOT_SUPPORTED_BY_WIDGET": "Loại hiển thị không được hỗ trợ bởi widget.",
-    "USER_WIDGET_ACCESS_DENIED": "Bạn không có quyền truy cập widget này.",
-    "WIDGET_CODE_ALREADY_EXISTS": "Mã widget đã tồn tại",
-    "ONLY_OWN_DASHBOARD_ACCESS": "Bạn chỉ có quyền thao tác trên dashboard của chính mình."
-  },
   "qrcode": {
     "DEPARTMENT_CODE_REQUIRED": "Department code is required.",
     "OUTLET_CODE_REQUIRED": "Outlet code is required.",
@@ -650,6 +669,9 @@
     "QRCODE_GENERATED_SUCCESSFULLY": "QR code generated successfully.",
     "SYS_URL_GEN_QRCODE_NOT_CONFIGURED": "Tham số hệ thống SYS_URL_GEN_QRCODE chưa được cấu hình."
   },
+  // End ModulFoodOrder
+
+  // ModuleIntegration
   "connection": {
     "EXELY_CONNECTION_CONFIGURATION_NOT_FOUND": "Không tìm thấy cấu hình kết nối Exely."
   },
@@ -662,6 +684,272 @@
   "extraService": {
     "NOT_FOUND": "Không tìm thấy dịch vụ bổ sung."
   },
+  // End ModuleIntegration
+
+  // ModuleWholeSale
+  "businessPartner": {
+    "S1_REQUIRED": "S1 là bắt buộc.",
+    "S1_TOO_LONG": "S1 tối đa 12 ký tự.",
+    "CUSTOMER_NOT_FOUND": "Không tìm thấy khách hàng.",
+    "PARTNER_NOT_FOUND": "Không tìm thấy đối tượng.",
+    "INVALID_PARTNER_ID": "Mã đối tượng là bắt buộc và tối đa 20 ký tự.",
+    "PARTNER_TYPE_UNAVAILABLE": "Loại đối tượng không tồn tại hoặc đã ngừng sử dụng.",
+    "COUNTRY_UNAVAILABLE": "Quốc gia không tồn tại hoặc đã ngừng sử dụng.",
+    "INVALID_PROVINCE_FOR_COUNTRY": "Tỉnh/thành phố không hợp lệ với quốc gia đã chọn.",
+    "PARTNER_TYPE_REQUIRED": "Vui lòng chọn loại đối tượng.",
+    "COUNTRY_REQUIRED": "Vui lòng chọn quốc gia.",
+    "PROVINCE_REQUIRED": "Vui lòng chọn tỉnh/thành phố."
+  },
+  "inventory": {
+    "ITEM_ID_ALREADY_EXISTS": "Mã hàng tồn kho đã tồn tại.",
+    "ITEM_ID_REQUIRED": "Mã hàng tồn kho là bắt buộc.",
+    "ITEM_NAME_REQUIRED": "Tên hàng tồn kho là bắt buộc.",
+    "ITEM_DETAILS_REQUIRED": "Thông tin hàng tồn kho là bắt buộc.",
+    "ITEM_ID_NOT_FOUND": "Không tìm thấy mặt hàng '{0}'.",
+    "INVALID_ITEM_ID": "Mã mặt hàng là bắt buộc và tối đa 20 ký tự.",
+    "ITEM_NOT_FOUND": "Không tìm thấy hàng hóa.",
+    "UNIT_NOT_FOUND": "Đơn vị tính '{0}' không tồn tại.",
+    "ITEM_TYPE_NOT_FOUND": "Loại mặt hàng '{0}' không tồn tại."
+  },
+  "paymentAndDeposit": {
+    "DUPLICATE_SURPLUS_VOUCHER_NUMBER": "Cấu hình sinh số trả về số phiếu tiền dư bị trùng.",
+    "INVALID_DEPOSIT_INPUT": "Chỉ gửi danh sách khoản cọc khi lập phiếu DC và không gửi đồng thời DepositAmount.",
+    "CONFLICTING_FEE_INPUT": "Chỉ gửi một cách khai báo chi phí.",
+    "INVALID_FEE_VOUCHER": "Chỉ phiếu thu tiền được lập kèm phiếu thu phí với số tiền lớn hơn 0.",
+    "SETTLEMENT_ON_CREATION_UNSUPPORTED": "Chỉ phiếu thuộc nhóm phiếu thu / đặt cọc (nhóm 11) mới có thể thanh toán khi tạo.",
+    "PAYMENT_LINES_REQUIRE_RECEIPT": "Dòng thanh toán chỉ áp dụng cho phiếu thu tiền.",
+    "FEE_NOTE_TOO_LONG": "Ghi chú chi phí tối đa 400 ký tự.",
+    "VOUCHER_NUMBER_GENERATION_FAILED": "Không sinh được số chứng từ loại {0}.",
+    "PARTNER_NOT_FOUND": "Không tìm thấy khách hàng hoặc nhà cung cấp.",
+    "VOUCHER_ID_NOT_FOUND": "Không tìm thấy phiếu {0}.",
+    "CHECK_DEFAULT_VOUCHER_TYPE": "Kiểm tra cấu hình loại phiếu SAL_VoucherTypeDefault trong SYS_Param.",
+    "INVALID_RECEIPT_DETAILS": "Kiểm tra lại mã khách hàng, ngày lập và ghi chú của phiếu.",
+    "VOUCHER_TYPE_MISSING_OR_DELETED": "Loại phiếu {0} không tồn tại hoặc đã bị xóa.",
+    "INVALID_VOUCHER_TYPE": "Loại phiếu không hợp lệ.",
+    "UNSUPPORTED_VOUCHER_GROUP": "Nhóm loại phiếu {0} không được hỗ trợ.",
+    "DEPOSIT_UNAVAILABLE": "Phiếu cọc {0} không còn hiệu lực hoặc không thuộc khách hàng đã chọn.",
+    "PURCHASE_VOUCHER_UNAVAILABLE": "Phiếu mua hàng {0} không còn hiệu lực hoặc không thuộc đối tượng đã chọn.",
+    "PAYMENT_VOUCHER_UNAVAILABLE": "Phiếu thanh toán {0} không còn có thể dùng cho khách hàng đã chọn.",
+    "TOO_MANY_FEE_LINES": "Số dòng phí vượt quá giới hạn của một phiếu thu.",
+    "INVALID_AMOUNT_PRECISION_OR_RANGE": "Số tiền vượt giới hạn hoặc có quá 4 chữ số thập phân.",
+    "FEE_NAME_TOO_LONG": "Tên chi phí tối đa 400 ký tự.",
+    "SALES_VOUCHER_NOTE_TOO_LONG": "Chỉ nhập ghi chú tối đa 400 ký tự cho mỗi phiếu bán hàng đã chọn.",
+    "DEPOSIT_VOUCHER_NOTE_TOO_LONG": "Chỉ nhập ghi chú tối đa 400 ký tự cho mỗi phiếu đặt cọc đã chọn.",
+    "INVALID_SALES_VOUCHER_SELECTION": "Chọn các phiếu bán hàng hợp lệ, không trùng lặp, để thanh toán.",
+    "SALES_VOUCHER_REQUIRED": "Chọn ít nhất một phiếu bán hàng để thanh toán.",
+    "SALES_VOUCHER_TYPE_NOT_CONFIGURED": "Chưa cấu hình loại phiếu bán hàng (nhóm 22) trong IT1007.",
+    "INVALID_DEPOSIT_VOUCHER_LIST": "Danh sách phiếu cọc không hợp lệ hoặc có phiếu bị trùng.",
+    "INVALID_PAYMENT_VOUCHER_LIST": "Danh sách phiếu thanh toán không hợp lệ hoặc có phiếu bị trùng.",
+    "INVALID_DEPOSIT_LINE": "Mỗi khoản cọc cần số tiền lớn hơn 0 và ghi chú tối đa 400 ký tự.",
+    "DEPOSIT_AMOUNT_OR_VOUCHERS_REQUIRED": "Nhập số tiền đặt cọc hoặc chọn phiếu đặt cọc / phiếu thanh toán để thanh toán.",
+    "INELIGIBLE_SALES_VOUCHER": "Phiếu {0} không phải phiếu bán hàng VND đã trừ tồn, chưa thanh toán của khách này.",
+    "INVALID_STANDALONE_DEPOSIT": "Phiếu đặt cọc cần số tiền lớn hơn 0 và không chọn phiếu nguồn.",
+    "SOURCE_REQUIRES_SALES_SETTLEMENT": "Phiếu đặt cọc không chọn phiếu nguồn khi không thanh toán phiếu bán hàng.",
+    "DEPOSIT_SETTLEMENT_SHORTFALL": "Tổng tiền đặt cọc và chứng từ đã chọn còn thiếu {0:G29} VND so với tổng tiền phiếu bán hàng.",
+    "USE_SETTLEMENT_FOR_SALES_VOUCHERS": "Vui lòng sử dụng chức năng thanh toán khi chọn phiếu bán hàng cho phiếu đặt cọc.",
+    "DUPLICATE_FEE_VOUCHER_NUMBER": "Cấu hình sinh số chứng từ trả về số phiếu trùng cho khoản phí.",
+    "EDIT_REQUIRES_PENDING_RECEIPT": "Chỉ phiếu thu tiền đang chờ mới có thể chỉnh sửa.",
+    "EDIT_REQUIRES_UNUSED_PENDING_RECEIPT": "Chỉ phiếu thu tiền đang chờ và chưa được dùng làm nguồn mới có thể chỉnh sửa.",
+    "DEPOSIT_REQUIRES_BALANCE_DUE": "Chỉ sử dụng cọc khi có số tiền cần thanh toán.",
+    "SELECT_SALES_VOUCHER_FIRST": "Chọn phiếu bán hàng trước khi dùng phiếu cọc hoặc thêm phí.",
+    "RECEIPT_TYPE_NOT_CONFIGURED": "Chưa cấu hình loại phiếu thu tiền trong IT1007.",
+    "INVALID_PAYMENT_LINE_REFERENCE": "Dòng thanh toán bị trùng hoặc không thuộc phiếu đang sửa.",
+    "SELF_REFERENCE_NOT_ALLOWED": "Không thể chọn chính phiếu đang chỉnh sửa làm phiếu nguồn.",
+    "RECEIPT_TYPE_UNDETERMINED": "Không xác định được loại phiếu thu tiền.",
+    "INVALID_RECEIPT_TYPE": "Loại phiếu thu tiền không hợp lệ.",
+    "INVALID_RECEIPT_ID_OR_TYPE": "Mã phiếu hoặc loại phiếu thu tiền không hợp lệ.",
+    "INVALID_RECEIPT_ID": "Mã phiếu thu tiền không hợp lệ.",
+    "INVALID_PAYMENT_LINE": "Mỗi dòng thanh toán cần có ngày hợp lệ và số tiền lớn hơn 0.",
+    "POSITIVE_PAYMENT_REQUIRED": "Nhập dòng thanh toán hoặc chọn phiếu thanh toán có số tiền lớn hơn 0.",
+    "PAYMENT_REQUIRED": "Nhập dòng thanh toán hoặc chọn phiếu thanh toán.",
+    "SETTLE_FEE_WITH_RECEIPT": "Phiếu thu phí được thanh toán cùng phiếu thu tiền.",
+    "INVALID_RECEIPT_DATA": "Phiếu thu tiền có dữ liệu không hợp lệ.",
+    "RECEIPT_ALREADY_USED": "Phiếu thu tiền đã được dùng trong một phiếu thanh toán khác.",
+    "RECEIPT_ALREADY_SETTLED": "Phiếu thu tiền đã được thanh toán. Vui lòng tải lại chi tiết.",
+    "RECEIPT_NOT_PENDING": "Phiếu thu tiền không ở trạng thái chờ thanh toán.",
+    "SOURCE_AMOUNT_CHANGED": "Số tiền phiếu nguồn đã thay đổi. Vui lòng kiểm tra lại phiếu thu.",
+    "PAYMENT_SHORTFALL": "Số tiền thanh toán và cọc còn thiếu {0:G29} VND.",
+    "INVALID_PAYMENT_NAME_OR_NOTE": "Tên thanh toán tối đa 255 ký tự và ghi chú tối đa 400 ký tự.",
+    "RECEIPT_FEE_DESCRIPTION": "Thu phí kèm phiếu thu tiền.",
+    "CONFLICTING_WITHDRAWAL_INPUT": "Chỉ gửi danh sách dòng phiếu chi hoặc WithdrawalAmount, không gửi đồng thời.",
+    "PURCHASE_VOUCHER_NOTE_TOO_LONG": "Chỉ nhập ghi chú tối đa 400 ký tự cho mỗi phiếu mua hàng đã chọn.",
+    "INVALID_PURCHASE_VOUCHER_LIST": "Danh sách phiếu mua hàng không hợp lệ hoặc có phiếu bị trùng.",
+    "INVALID_WITHDRAWAL_LINE": "Mỗi dòng phiếu chi cần có ngày hợp lệ và số tiền lớn hơn 0.",
+    "POSITIVE_WITHDRAWAL_REQUIRED": "Nhập số tiền chi lớn hơn 0.",
+    "INVALID_WITHDRAWAL_SOURCE_TYPE": "Phiếu chi chỉ được chọn phiếu đặt cọc và phiếu thanh toán, không chọn phiếu bán hàng.",
+    "INVALID_WITHDRAWAL_NAME_OR_NOTE": "Tên phiếu chi tối đa 255 ký tự và ghi chú tối đa 400 ký tự.",
+    "WITHDRAWAL_TOTAL_MISMATCH": "Tổng số tiền phiếu chi ({0:G29} VND) phải bằng tổng số tiền các chứng từ đã chọn ({1:G29} VND).",
+    "MATCHING_WITHDRAWAL_SOURCES_REQUIRED": "Vui lòng chọn ít nhất một chứng từ nguồn có tổng số tiền bằng tổng số tiền phiếu chi.",
+    "WITHDRAWAL_LINE_REQUIRED": "Vui lòng nhập ít nhất một dòng phiếu chi hợp lệ.",
+    "DELETE_REQUIRES_INCOMPLETE_VOUCHER": "Chỉ được xóa phiếu ở trạng thái chưa hoàn thành.",
+    "VOUCHER_TYPE_NOT_CONFIGURED": "Chưa cấu hình loại phiếu trong IT1007.",
+    "DEPOSIT_REFERENCED": "Không thể xóa phiếu đặt cọc vì đang được tham chiếu bởi phiếu khác.",
+    "FEE_VOUCHER_COMPLETED": "Không thể xóa phiếu thu tiền vì phiếu thu phí đi kèm đã hoàn thành.",
+    "VOUCHER_REFERENCED": "Không thể xóa phiếu vì đang được tham chiếu bởi phiếu khác.",
+    "VOUCHER_NOT_FOUND": "Không tìm thấy phiếu.",
+    "VOUCHER_TYPE_UNDETERMINED": "Không xác định được loại chứng từ của phiếu.",
+    "VOUCHER_TYPE_MISSING_OR_UNSUPPORTED": "Loại phiếu {0} không tồn tại hoặc không được hỗ trợ.",
+    "INVALID_VOUCHER_ID_OR_TYPE": "Mã phiếu hoặc loại phiếu không hợp lệ.",
+    "AMBIGUOUS_VOUCHER_ID": "Mã phiếu trùng giữa các loại. Vui lòng chọn loại phiếu.",
+    "DELETE_FEE_WITH_RECEIPT": "Phiếu thu phí được xóa cùng phiếu thu tiền.",
+    "DEPOSIT_LINES_CHANGED": "Các dòng cọc đã thay đổi. Mở lại phiếu cọc để kiểm tra.",
+    "INVALID_DEPOSIT_AMOUNT_OR_NOTE": "Các khoản cọc phải có số tiền hợp lệ và ghi chú tối đa 400 ký tự.",
+    "UPDATE_DEPOSITS_WITH_VOUCHER": "Cần cập nhật các khoản cọc cùng với phiếu cọc.",
+    "EDIT_AMOUNT_REQUIRES_VND": "Chỉ hỗ trợ sửa số tiền của phiếu cọc VND.",
+    "EDIT_REQUIRES_ACTIVE_DEPOSIT": "Chỉ phiếu đặt cọc còn hiệu lực mới được cập nhật.",
+    "ORIGINAL_DEPOSIT_EDIT_LIMIT": "Chỉ sửa ngày lập hoặc số tiền trên phiếu đặt cọc gốc.",
+    "RECEIPT_OR_DEPOSIT_NOT_FOUND": "Không tìm thấy phiếu thu tiền hoặc phiếu đặt cọc.",
+    "UPDATE_UNSUPPORTED": "Loại phiếu này không hỗ trợ cập nhật.",
+    "INVALID_DATE_OR_NOTE": "Ngày lập hoặc ghi chú không hợp lệ.",
+    "FEE_VOUCHER_READ_ONLY": "Phiếu thu phí đã lập chỉ có thể xem chi tiết.",
+    "INVALID_DC_DEPOSIT_AMOUNT": "Số tiền đặt cọc chỉ áp dụng cho phiếu DC và phải lớn hơn 0, tối đa 4 chữ số thập phân.",
+    "INVALID_PAYMENT_DATE": "Ngày của dòng thanh toán không hợp lệ.",
+    "INVALID_LINKED_AMOUNT": "Số tiền liên kết trên phiếu không hợp lệ.",
+    "SUITABLE_VOUCHER_TYPE_NOT_CONFIGURED": "Chưa cấu hình loại phiếu phù hợp trong IT1007.",
+    "VOUCHER_TYPE_INVALID_OR_DELETED": "Loại phiếu {0} không hợp lệ hoặc đã bị xóa.",
+    "FEE_VOUCHER_LABEL": "Phiếu thu phí",
+    "INVALID_DATE_RANGE": "Từ ngày phải nhỏ hơn hoặc bằng đến ngày.",
+    "VALID_CUSTOMER_REQUIRED": "Vui lòng chọn khách hàng hợp lệ."
+  },
+  "salesTicket": {
+    "SALES_TYPE_NOT_CONFIGURED": "Chưa cấu hình loại chứng từ bán hàng (nhóm 22) trong IT1007.",
+    "DEDICATED_TRIP_TYPE_NOT_CONFIGURED": "Chưa cấu hình loại chứng từ chuyến xe (nhóm 21) riêng trong IT1007.",
+    "NOTE_TOO_LONG": "Ghi chú phiếu bán hàng tối đa 400 ký tự.",
+    "NUMBER_GENERATION_FAILED": "Không sinh được số phiếu bán hàng.",
+    "TRIP_LINE_NOT_FOUND": "Không tìm thấy dòng hàng của chuyến xe đã chọn.",
+    "CUSTOMER_NOT_FOUND": "Không tìm thấy khách hàng.",
+    "DELETE_REQUIRES_PROCESSING": "Chỉ có thể xóa phiếu bán hàng ở trạng thái đang xử lý.",
+    "TRIP_DOCUMENT_TYPE_REQUIRED": "Chưa cấu hình loại chứng từ TRIP riêng cho chuyến xe.",
+    "LINKED_RECEIPT_OR_DEPOSIT": "Không thể xóa phiếu bán hàng đã liên kết phiếu thu hoặc phiếu đặt cọc.",
+    "NOT_FOUND": "Không tìm thấy phiếu bán hàng.",
+    "ORIGINAL_TRIP_LINE_NOT_FOUND": "Không xác định được dòng hàng gốc của {0} trên chuyến xe.",
+    "INVALID_ID": "Mã phiếu bán hàng không hợp lệ.",
+    "INVALID_RETURN_QUANTITY": "Số lượng trên dòng hàng cần hoàn kho không hợp lệ.",
+    "AMOUNT_OR_TAX_OUT_OF_RANGE": "Thành tiền hoặc tiền thuế vượt quá giới hạn cho phép.",
+    "INSUFFICIENT_REMAINING_QUANTITY": "Hàng {0} có số lượng còn lại không đủ (chỉ còn {1:0.########}).",
+    "RETURN_TO_TRIP_FAILED": "Không thể hoàn hàng {0} về chuyến {1}.",
+    "INSUFFICIENT_SOLD_QUANTITY": "Số lượng đã bán của hàng {0} không đủ để hoàn kho.",
+    "QUANTITY_EDIT_REQUIRES_PROCESSING": "Chỉ có thể chỉnh sửa số lượng trên phiếu đang xử lý.",
+    "LINE_CHANGES_REQUIRE_PROCESSING": "Chỉ có thể thêm hoặc xóa hàng trên phiếu đang xử lý.",
+    "LINES_CHANGED": "Danh sách hàng trên phiếu đã thay đổi. Vui lòng mở lại phiếu rồi thử lại.",
+    "LINE_DOES_NOT_BELONG_TO_VOUCHER": "Dòng hàng không thuộc phiếu bán hàng đang cập nhật.",
+    "SETTLED_VOUCHER_READ_ONLY": "Không thể chỉnh sửa phiếu bán hàng đã thanh toán.",
+    "STOCK_DEDUCTED_TRIP_CHANGE_FORBIDDEN": "Không thể đổi chuyến xe của dòng hàng đã trừ tồn.",
+    "INVALID_NEW_CUSTOMER": "Mã khách hàng mới không tồn tại hoặc chưa được đánh dấu là khách hàng.",
+    "INVALID_CURRENT_QUANTITY": "Số lượng hiện tại trên dòng hàng không hợp lệ.",
+    "INVALID_REQUESTED_STATUS": "Trạng thái phiếu bán hàng '{0}' không hợp lệ.",
+    "PAID_STATUS_NOT_CONFIGURED": "Chưa cấu hình trạng thái đã thanh toán cho phiếu bán hàng.",
+    "INVALID_UNIT_PRICE": "Đơn giá phải từ 0 trở lên, tối đa 4 chữ số thập phân và trong giới hạn cho phép.",
+    "LINE_NOTE_TOO_LONG": "Ghi chú của dòng hàng tối đa 400 ký tự.",
+    "INVALID_QUANTITY": "Số lượng phải lớn hơn 0, tối đa 20 chữ số phần nguyên và 8 chữ số thập phân.",
+    "AMOUNT_OUT_OF_RANGE": "Thành tiền vượt quá giới hạn cho phép.",
+    "VALID_TRIP_LINE_REQUIRED": "Vui lòng chọn dòng hàng hợp lệ từ chuyến xe.",
+    "VALID_SALE_DATE_REQUIRED": "Vui lòng chọn ngày bán hợp lệ.",
+    "ITEM_REQUIRED": "Vui lòng thêm ít nhất một hàng hóa.",
+    "INVALID_ITEM_LINE": "Dòng hàng hóa không hợp lệ.",
+    "INVALID_LINE_TRANSACTION_ID": "Mã giao dịch của dòng hàng không hợp lệ hoặc bị trùng.",
+    "VALID_VOUCHER_REQUIRED": "Vui lòng chọn phiếu bán hàng hợp lệ."
+  },
+  "saleTrip": {
+    "LICENSE_PLATE_TOO_LONG": "Biển số xe tối đa 20 ký tự.",
+    "INVALID_WASTE_INPUT": "Chỉ nhập rác hủy tổng hoặc theo từng dòng. Rác hủy tổng phải từ 0 trở lên, tối đa 8 chữ số thập phân.",
+    "VALID_TRIP_TYPE_NOT_CONFIGURED": "Chưa cấu hình loại chứng từ chuyến xe (nhóm 21) hợp lệ trong IT1007.",
+    "PURCHASE_TYPE_NOT_CONFIGURED": "Chưa cấu hình loại chứng từ MH hợp lệ.",
+    "INVALID_COST_LINE": "Dòng chi phí không hợp lệ.",
+    "TRIP_NOTE_TOO_LONG": "Ghi chú chuyến xe tối đa 400 ký tự.",
+    "ITEM_NOTE_TOO_LONG": "Ghi chú hàng hóa tối đa 400 ký tự.",
+    "INVALID_PURCHASE_PRICE": "Giá nhập phải từ 0 trở lên, tối đa 4 chữ số thập phân.",
+    "TRIP_NUMBER_GENERATION_FAILED": "Không sinh được số chứng từ chuyến xe hợp lệ.",
+    "ITEMS_NOT_FOUND": "Không tìm thấy hàng hóa {0}.",
+    "SUPPLIER_NOT_FOUND": "Không tìm thấy nhà cung cấp.",
+    "WASTE_REASON_TOO_LONG": "Lý do rác hủy tối đa 255 ký tự.",
+    "TRIP_ID_ALREADY_EXISTS": "Mã chuyến xe đã tồn tại.",
+    "TRIP_ID_TOO_LONG": "Mã chuyến xe tối đa 20 ký tự.",
+    "USER_ID_TOO_LONG": "Mã user nhập tối đa 20 ký tự.",
+    "INVALID_WASTE_QUANTITY": "Số lượng rác hủy phải từ 0 trở lên, tối đa 8 chữ số thập phân.",
+    "INVALID_FINISHED_QUANTITY": "Số lượng thành phẩm phải lớn hơn 0, tối đa 8 chữ số thập phân.",
+    "CATALOG_ITEM_REQUIRED": "Vui lòng chọn hàng hóa từ danh mục.",
+    "ENTRY_DATE_REQUIRED": "Vui lòng chọn ngày nhập.",
+    "SUPPLIER_REQUIRED": "Vui lòng chọn nhà cung cấp.",
+    "TRIP_NOT_FOUND": "Không tìm thấy chuyến xe.",
+    "TRIP_REQUIRED": "Vui lòng chọn chuyến xe.",
+    "TRIP_TYPE_NOT_CONFIGURED": "Chưa cấu hình loại chứng từ chuyến xe (nhóm 21) trong IT1007.",
+    "TRIP_LINKED_TO_WITHDRAWAL": "Không thể xóa chuyến xe đã liên kết phiếu chi.",
+    "TRIP_HAS_SOLD_ITEMS": "Không thể xóa chuyến xe vì đã có hàng hóa được bán.",
+    "TRIP_HAS_SALES_VOUCHER_ITEMS": "Không thể xóa chuyến xe vì đã có hàng hóa được dùng để tạo phiếu bán hàng.",
+    "TRIP_INVENTORY_NOT_FOUND": "Không tìm thấy dữ liệu hàng hóa của chuyến xe.",
+    "REOPEN_REQUIRES_STOPPED_TRIP": "Chỉ có thể mở lại chuyến xe đã dừng.",
+    "DUPLICATE_ITEM_TRANSACTION_IDS": "Danh sách hàng hóa có mã giao dịch bị trùng.",
+    "SOLD_ITEM_ID_CHANGE_FORBIDDEN": "Không thể đổi mã hàng của dòng đã bán.",
+    "WASTE_CHANGE_FORBIDDEN": "Không thể thay đổi rác hủy khi đang giữ số liệu đã lưu.",
+    "SOLD_ITEM_DELETE_FORBIDDEN": "Không thể xóa dòng hàng đã bán.",
+    "ITEM_USED_IN_SALES_VOUCHER": "Không thể xóa dòng hàng đang được dùng trong phiếu bán hàng.",
+    "INVALID_UNALLOCATED_WASTE": "Số lượng rác hủy chưa phân bổ phải từ 0 trở lên, tối đa 8 chữ số thập phân.",
+    "FINISHED_QUANTITY_BELOW_SOLD": "Số lượng thành phẩm của hàng {0} phải từ {1:0.########} trở lên vì đã bán.",
+    "INVALID_STATUS": "Trạng thái chuyến xe không hợp lệ.",
+    "COST_NO_LONGER_ON_TRIP": "Khoản chi phí cần sửa không còn trong chuyến xe.",
+    "COST_CONTENT_CONFLICT": "Khoản chi phí đã tồn tại với nội dung khác.",
+    "INVALID_COST_LINE_ID": "Mã dòng chi phí không hợp lệ hoặc bị trùng.",
+    "INVALID_REQUESTED_STATUS": "Trạng thái chuyến xe '{0}' không hợp lệ.",
+    "INVALID_STORED_SOLD_QUANTITY": "Số lượng đã bán lưu trên chuyến xe không hợp lệ.",
+    "INVALID_STATUS_CONFIGURATION": "Cấu hình TripVoucherStatus cho {0} không hợp lệ hoặc bị trùng.",
+    "STATUS_NOT_CONFIGURED": "Chưa cấu hình trạng thái {0} cho chuyến xe.",
+    "INVALID_COST_UNIT_PRICE": "Đơn giá phải từ 0 trở lên, tối đa 15 chữ số phần nguyên và 4 chữ số thập phân.",
+    "COST_NOTE_TOO_LONG": "Ghi chú chi phí tối đa 1000 ký tự.",
+    "INVALID_COST_QUANTITY": "Số lượng phải lớn hơn 0, tối đa 15 chữ số phần nguyên và 3 chữ số thập phân.",
+    "INVALID_COST_NAME": "Tên chi phí phải có từ 1 đến 200 ký tự."
+  },
+  "voucherType": {
+    "ID_ALREADY_EXISTS": "Mã loại phiếu đã tồn tại.",
+    "DETAILS_REQUIRED": "Thông tin loại phiếu là bắt buộc.",
+    "ID_NOT_FOUND": "Không tìm thấy loại phiếu '{0}'.",
+    "ID_MISMATCH": "Mã loại phiếu trong URL và request phải giống nhau; không được đổi khóa chính.",
+    "INVALID_PAGINATION": "Thông tin phân trang không hợp lệ.",
+    "FIELD_TOO_LONG": "{0} tối đa 20 ký tự.",
+    "INVALID_FLAGS": "IsDefault và Separated chỉ nhận 0 hoặc 1.",
+    "INVALID_SEPARATOR": "Ký tự phân cách tối đa 1 ký tự và bắt buộc khi Separated = 1.",
+    "INVALID_ID": "Mã loại phiếu là bắt buộc và tối đa 20 ký tự.",
+    "GROUP_LABEL": "Nhóm phiếu",
+    "NEGATIVE_OUTPUT_SETTINGS": "OutputOrder và OutputLength không được âm.",
+    "INVALID_NAME": "Tên loại phiếu là bắt buộc và tối đa 400 ký tự."
+  },
+  "fileStorage": {
+    "STORAGE_DIRECTORY_MISSING": "Cấu hình lỗi: Thư mục lưu trữ không tồn tại và không được phép tạo tự động trên Production. Path: {0}",
+    "EMPTY_FILE": "Tệp trống."
+  },
+  "repository": {
+    "ENTITY_HAS_NO_PRIMARY_KEY": "Entity '{0}' không có khóa chính. Hãy truyền orderBy để phân trang.",
+    "KEY_VALUES_REQUIRED": "Giá trị khóa không được null hoặc rỗng.",
+    "TRANSACTION_ALREADY_ACTIVE": "Đã có một giao dịch đang hoạt động.",
+    "NO_TRANSACTION_TO_COMMIT": "Không có giao dịch đang hoạt động để xác nhận.",
+    "QUERY_REQUIRES_TRANSACTION": "Phải mở transaction trước khi thực hiện truy vấn."
+  },
+  "userContext": {
+    "CUSTOMER_CODE_CLAIM_MISSING": "Token thiếu thông tin CustomerCode.",
+    "USER_ID_CLAIM_MISSING": "Token thiếu thông tin UserId.",
+    "USERNAME_CLAIM_MISSING": "Token thiếu thông tin Username."
+  },
+  "report": {
+    "INVALID_FIELD_FORMAT": "Định dạng dữ liệu của '{0}' không hợp lệ.",
+    "CONFIGURATION_NOT_FOUND": "Không tìm thấy cấu hình báo cáo: {0}",
+    "TEMPLATE_CODE_NOT_FOUND": "Không tìm thấy template báo cáo: {0}",
+    "EXECUTION_FAILED": "Lỗi thực thi dữ liệu báo cáo. Chi tiết lỗi: {0}",
+    "FIELD_REQUIRED": "Trường dữ liệu '{0}' là bắt buộc, vui lòng chọn.",
+    "INVALID_DATABASE_CONFIGURATION": "Vui lòng kiểm tra cấu hình cơ sở dữ liệu. Dữ liệu chưa được khai báo hoặc không hợp lệ."
+  },
+  "reportTemplate": {
+    "TEMPLATE_GROUP_NOT_FOUND": "Không tìm thấy nhóm template báo cáo.",
+    "TEMPLATE_NOT_FOUND": "Không tìm thấy mẫu báo cáo.",
+    "TEMPLATE_CODE_ALREADY_EXISTS": "Mã template báo cáo '{0}' đã tồn tại.",
+    "TEMPLATE_FILE_NOT_FOUND": "Không tìm thấy mẫu báo cáo: {0}",
+    "INVALID_TEMPLATE_NAME": "Tên mẫu báo cáo không hợp lệ."
+  },
+  "voucherNumber": {
+    "SEQUENCE_EXHAUSTED": "Đã hết số thứ tự cho tiền tố này."
+  },
+  // End ModuleWholeSale
+
+  // ModulePayment
   "shift": {
     "INVALID_FILTERS_OR_PAGINATION": "Bộ lọc hoặc phân trang không hợp lệ. PageNumber phải lớn hơn 0, PageSize phải từ 1 đến 100, Status phải là 1 hoặc 2.",
     "OPEN_SESSION_ALREADY_EXISTS": "Người dùng đã có phiên ca đang mở tại bộ phận, điểm bán và ngày kinh doanh này. Vui lòng đóng phiên ca đó trước khi mở ca khác.",
@@ -682,4 +970,5 @@
     "NOT_FOUND": "Không tìm thấy ca làm việc.",
     "INVALID_SCOPE": "Vui lòng cung cấp điểm bán, bộ phận, ngày kinh doanh hợp lệ và mã ca dạng số."
   }
+  // End ModulePayment
 }
